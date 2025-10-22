@@ -72,7 +72,7 @@ function Projects() {
       <section>
         <h2>Calculator Project</h2>
         <div className="calculator">
-          <h3>David's Panda Calculator</h3>
+          <h3>David's Panda Themed Calculator</h3>
 
           <label htmlFor="num1">Enter first number</label>
           <input
